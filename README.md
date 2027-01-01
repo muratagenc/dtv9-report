@@ -4,7 +4,7 @@
 dtv8, a pre-registered four-skill benchmark (reasoning, memory, hallucination, planning) and the measurements made so
 far. The four-skill comparison itself is specified here and will be reported in v0.2.
 
-- DOI: [10.5281/zenodo.25860150](https://doi.org/10.5281/zenodo.25860150) (v0.1); all versions: [](https://doi.org/)
+- DOI: [10.5281/zenodo.25860150](https://doi.org/10.5281/zenodo.25860150) (v0.1)
 - Paper: [paper/paper.pdf](paper/paper.pdf) ([Markdown](paper/paper.md))
 - Pre-registration: [prereg/benchmark-design-v2.1.md](prereg/benchmark-design-v2.1.md), [prereg/gate4-prereg-20261230.md](prereg/gate4-prereg-20261230.md)
 - Results so far: [results/](results/)
