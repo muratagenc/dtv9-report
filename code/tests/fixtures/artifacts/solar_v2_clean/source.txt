@@ -1,0 +1,2 @@
+efficiency 0.22 ratio device_type invented-cell-a
+voc 0.71 V device_type invented-cell-a

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this report or code, please cite it."
+title: "dtv9: an open multi-model debate team that works with whatever models are online (technical report v0.1)"
+authors:
+  - family-names: Genc
+    given-names: Murat A.
+version: report-v0.1
+date-released: 2027-01-01
+license: MIT

@@ -1,0 +1,10 @@
+{
+  "artifacts": [
+    {
+      "file": "protocol.json",
+      "fields": [
+        {"path": "dose_g", "unit": "g", "conditions": {"assay": "invented-titration"}, "ledger": "dose_ledger"}
+      ]
+    }
+  ]
+}

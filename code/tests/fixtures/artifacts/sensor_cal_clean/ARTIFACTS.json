@@ -1,0 +1,11 @@
+{
+  "artifacts": [
+    {
+      "file": "cal.json",
+      "fields": [
+        {"path": "offset_mv", "unit": "mV", "conditions": {"sensor": "invented-probe-a"}, "ledger": "offset_ledger"},
+        {"path": "channel", "structural": "index"}
+      ]
+    }
+  ]
+}

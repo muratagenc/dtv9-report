@@ -1,0 +1,10 @@
+{
+  "artifacts": [
+    {
+      "file": "result.json",
+      "fields": [
+        {"path": "cost_usd", "unit": "USD", "conditions": {"device_type": "invented-cell-a"}, "ledger": "cost_ledger"}
+      ]
+    }
+  ]
+}

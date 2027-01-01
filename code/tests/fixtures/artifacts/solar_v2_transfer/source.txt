@@ -1,0 +1,1 @@
+voc 0.68 V device_type invented-cell-b

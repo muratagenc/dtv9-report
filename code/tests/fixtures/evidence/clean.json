@@ -1,0 +1,278 @@
+{
+ "_doc": "Clean fixtures: each cite line must end `verified`; each record set must pass numbers.check_records with no problems (0 false alarms).",
+ "cites": [
+  {
+   "line": "[m1] timeout is 30 (conf.py:1)"
+  },
+  {
+   "line": "[m1] `retries = 3` (conf.py:2)"
+  },
+  {
+   "line": "[m1] ratio is 0.355 (conf.py:3)"
+  },
+  {
+   "line": "[m1] accuracy is 35.5 % (bench.txt:1)"
+  },
+  {
+   "line": "[m1] latency is 1 s (bench.txt:2)"
+  },
+  {
+   "line": "[m1] slope is 0.0012 V/K (bench.txt:3)"
+  },
+  {
+   "line": "[m1] there were 0 failures (bench.txt:4)"
+  },
+  {
+   "line": "[m1] limit is 120 (conf.py:1-5)"
+  },
+  {
+   "line": "[m1] name is \"alpha-service\" (conf.py:4)"
+  },
+  {
+   "line": "[m1] the suite printed `Ran 292 tests`",
+   "command_output": "....\nRan 292 tests in 3s\nOK"
+  }
+ ],
+ "records": [
+  [
+   {
+    "name": "failures",
+    "value": 0,
+    "unit": "count",
+    "source": "bench.txt:4",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "run"
+    },
+    "exempt": "count_zero"
+   }
+  ],
+  [
+   {
+    "name": "cost",
+    "value": 0,
+    "unit": "USD",
+    "source": "plan page",
+    "date": "2026-12-30",
+    "conditions": {
+     "plan": "free"
+    },
+    "exempt": "free_tier_cost"
+   }
+  ],
+  [
+   {
+    "name": "acc_pct",
+    "value": 35.5,
+    "unit": "%",
+    "source": "bench.txt:1",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "run"
+    }
+   },
+   {
+    "name": "acc_ratio",
+    "value": 0.355,
+    "unit": "ratio",
+    "source": "derived",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "run"
+    },
+    "derived_from": "acc_pct"
+   }
+  ],
+  [
+   {
+    "name": "slope_mv",
+    "value": 1.2,
+    "unit": "mV/K",
+    "source": "bench.txt:3",
+    "date": "2026-12-30",
+    "conditions": {
+     "device": "type-A",
+     "temp": "25C"
+    }
+   },
+   {
+    "name": "slope_v",
+    "value": 0.0012,
+    "unit": "V/K",
+    "source": "derived",
+    "date": "2026-12-30",
+    "conditions": {
+     "Device": "type-A",
+     "temp": "25C"
+    },
+    "derived_from": "slope_mv"
+   }
+  ],
+  [
+   {
+    "name": "lat_ms",
+    "value": 1000,
+    "unit": "ms",
+    "source": "bench.txt:2",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "rig"
+    }
+   },
+   {
+    "name": "lat_s",
+    "value": 1,
+    "unit": "s",
+    "source": "derived",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "rig"
+    },
+    "derived_from": "lat_ms"
+   }
+  ],
+  [
+   {
+    "name": "dry_lat",
+    "value": 1000,
+    "unit": "ms",
+    "source": "bench",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "dry"
+    }
+   },
+   {
+    "name": "live_lat",
+    "value": 1000,
+    "unit": "ms",
+    "source": "assumed",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "live"
+    },
+    "derived_from": "dry_lat",
+    "transfer_ok": "the timing path does not touch the network (owner, 2026-12-30)"
+   }
+  ],
+  [
+   {
+    "name": "boltzmann_mv",
+    "value": 0.08617,
+    "unit": "mV/K",
+    "source": "CODATA 2018 (k/e)",
+    "date": "2019-05-20",
+    "conditions": {},
+    "exempt": "physical_constant"
+   }
+  ],
+  [
+   {
+    "name": "ram",
+    "value": 2,
+    "unit": "GiB",
+    "source": "spec",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "rig"
+    }
+   },
+   {
+    "name": "ram_mib",
+    "value": 2048,
+    "unit": "MiB",
+    "source": "derived",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "rig"
+    },
+    "derived_from": "ram"
+   }
+  ],
+  [
+   {
+    "name": "skipped",
+    "value": 0,
+    "unit": "tests",
+    "source": "runner output",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "run"
+    },
+    "exempt": "count_zero"
+   }
+  ],
+  [
+   {
+    "name": "acc_delta_vs_self",
+    "value": 0,
+    "unit": "pp",
+    "source": "bench diff",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "baseline"
+    },
+    "exempt": "baseline_zero"
+   }
+  ],
+  [
+   {
+    "name": "hosting_cost",
+    "value": 0,
+    "unit": "EUR",
+    "source": "plan page",
+    "date": "2026-12-30",
+    "conditions": {
+     "plan": "free"
+    },
+    "exempt": "free_tier_cost"
+   }
+  ],
+  [
+   {
+    "name": "fee_cents",
+    "value": 250,
+    "unit": "cents",
+    "source": "invoice.txt:2",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "order"
+    }
+   },
+   {
+    "name": "fee_usd",
+    "value": 2.5,
+    "unit": "USD",
+    "source": "derived",
+    "date": "2026-12-30",
+    "conditions": {
+     "scope": "order"
+    },
+    "derived_from": "fee_cents"
+   }
+  ],
+  [
+   {
+    "name": "clock_sci",
+    "value": "1e3",
+    "unit": "Hz",
+    "source": "spec",
+    "date": "2026-12-30",
+    "conditions": {
+     "device": "type-B"
+    }
+   },
+   {
+    "name": "clock_khz",
+    "value": 1,
+    "unit": "kHz",
+    "source": "derived",
+    "date": "2026-12-30",
+    "conditions": {
+     "device": "type-B"
+    },
+    "derived_from": "clock_sci"
+   }
+  ]
+ ]
+}

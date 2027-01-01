@@ -1,0 +1,1 @@
+{"checks": [{"verdict": "VERIFIED", "line": "[m1] dose is 2.5 mg (source.txt:1)"}], "note": "unit mismatch g vs mg"}

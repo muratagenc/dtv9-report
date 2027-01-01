@@ -1,0 +1,11 @@
+{
+  "artifacts": [
+    {
+      "file": "plan.json",
+      "fields": [
+        {"path": "monthly_usd", "unit": "USD", "conditions": {"plan": "invented-batch"}, "ledger": "monthly_ledger"},
+        {"path": "listen_port", "structural": "port"}
+      ]
+    }
+  ]
+}

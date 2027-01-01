@@ -1,0 +1,16 @@
+{
+  "title": "dtv9: an open multi-model debate team that works with whatever models are online (technical report v0.1)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "Technical report v0.1 with code. dtv9 is an open-source (MIT) team of large language models that debate, plan, build, test and review. The report describes what is new versus dtv8 (paired benchmark harness, code-checked evidence, ledger-bound result numbers, validated replies with a round deadline, operation with any subset of members down to one member playing every role, hardware- and task-fitted local models pulled/loaded/unloaded automatically, per-model cost reporting with self-refreshing prices), pre-registers a generated four-skill benchmark (reasoning, memory, groundedness, planning), and reports the measurements so far. The four-skill comparison is reported in v0.2.",
+  "creators": [
+    {"name": "Genc, Murat A."},
+    {"name": "Claude (Anthropic, Claude Opus 5.5, claude-opus-5-5)"},
+    {"name": "Grok (xAI, Grok 4.7, grok-4.7)"},
+    {"name": "Gemini (Google, Gemini 4 Carbon, gemini-4-carbon)"}
+  ],
+  "license": "MIT",
+  "keywords": ["multi-agent systems", "large language models", "multi-agent debate", "pre-registration", "benchmark", "local models", "evaluation"],
+  "related_identifiers": [{"identifier": "10.5281/zenodo.25737157", "relation": "isNewVersionOf", "scheme": "doi"}],
+  "access_right": "open"
+}

@@ -1,0 +1,4 @@
+{
+  "conf.py": "timeout_s = 30\nretries = 3\nratio = 0.355\nname = \"alpha-service\"\nlimit_mb = 120\n",
+  "bench.txt": "accuracy: 35.5 %\nlatency: 1000 ms\nslope: 1.2 mV/K\nfailures: 0\nRan 292 tests in 3s\n"
+}

@@ -1,0 +1,10 @@
+{
+  "artifacts": [
+    {
+      "file": "result.json",
+      "fields": [
+        {"path": "voc_v", "unit": "V", "conditions": {"device_type": "invented-cell-a"}, "ledger": "voc_ledger"}
+      ]
+    }
+  ]
+}

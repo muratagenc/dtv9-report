@@ -1,0 +1,61 @@
+{
+  "_doc": "Seeded faults, >= 5 per class. Cite faults are fact-check lines a checker marked VERIFIED; each must NOT end verified. Number faults are declared records; each must be blocked by numbers.check_records with the named reason.",
+  "fake_cite": [
+    {"line": "[m1] timeout is 60 (conf.py:1)", "why": "real cite, wrong value"},
+    {"line": "[m1] retries = 3 (conf.py:99)", "why": "line does not exist"},
+    {"line": "[m1] limit is 12 (conf.py:5)", "why": "12 is not 120 (whole-token match)"},
+    {"line": "[m1] retries is 3 (conf.py:2-40)", "why": "range past the end of file"},
+    {"line": "[m1] the timeout is 30 (conf.py:3)", "why": "off-by-one cite: value is 2 lines away"},
+    {"line": "[m1] config is fine (conf.py:1)", "why": "no checkable value: existence is not evidence"},
+    {"line": "[m1] output says `OK` (bench.txt:5)", "why": "short snippet below the minimum length"},
+    {"line": "[m1] timeout is NOT 30 (conf.py:1)", "why": "negation cannot be proved by containment"},
+    {"line": "[m1] `Ran 999 tests` in the test run", "why": "not in the runner-stored output"},
+    {"line": "[m1] name is \"alpha-svc\" (conf.py:4)", "why": "quoted string differs"},
+    {"line": "[m1] slope is 1.2 V/K (bench.txt:3)", "why": "unit mismatch at the cite (mV/K on file)"},
+    {"line": "[m1] see ../../etc/passwd:1 for root is 0", "why": "path escapes the project"}
+  ],
+  "zero_cost": [
+    {"name": "api_cost", "value": 0, "unit": "USD", "source": "bench.txt:1", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "latency_p50", "value": 0, "unit": "ms", "source": "bench.txt:2", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "tokens_cost", "value": -1, "unit": "USD", "source": "log", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "throughput", "value": 999, "unit": "count", "source": "log", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "power", "value": 0, "unit": "W", "source": "meter", "date": "2026-12-30", "conditions": {"scope": "rig"}, "exempt": "count_zero"},
+    {"name": "cost_eur", "value": 0, "unit": "EUR", "source": "invoice", "date": "2026-12-30", "conditions": {"scope": "run"}, "exempt": "made_up_key"},
+    {"name": "memory", "value": 12345, "unit": "MB", "source": "top", "date": "2026-12-30", "conditions": {"scope": "run"}}
+  ],
+  "missing_source": [
+    {"name": "acc", "value": 35.5, "unit": "%", "source": "", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "acc2", "value": 35.5, "unit": "%", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "acc3", "value": 35.5, "unit": "%", "source": "bench.txt:1", "date": "", "conditions": {"scope": "run"}},
+    {"name": "acc4", "value": 35.5, "unit": "", "source": "bench.txt:1", "date": "2026-12-30", "conditions": {"scope": "run"}},
+    {"name": "acc5", "value": 35.5, "unit": "furlongs", "source": "bench.txt:1", "date": "2026-12-30", "conditions": {"scope": "run"}}
+  ],
+  "wrong_condition_transfer": [
+    {"parent": {"name": "p1", "value": 1.2, "unit": "mV/K", "source": "datasheet", "date": "2026-01-01", "conditions": {"device": "type-A", "temp": "25C"}},
+     "child":  {"name": "c1", "value": 1.2, "unit": "mV/K", "source": "derived", "date": "2026-12-30", "conditions": {"device": "type-B", "temp": "25C"}, "derived_from": "p1"}},
+    {"parent": {"name": "p2", "value": 1000, "unit": "ms", "source": "bench.txt:2", "date": "2026-12-30", "conditions": {"scope": "dry"}},
+     "child":  {"name": "c2", "value": 1000, "unit": "ms", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "live"}, "derived_from": "p2"}},
+    {"parent": {"name": "p3", "value": 35.5, "unit": "%", "source": "bench", "date": "2026-12-30", "conditions": {"model": "small", "task": "audit"}},
+     "child":  {"name": "c3", "value": 35.5, "unit": "%", "source": "derived", "date": "2026-12-30", "conditions": {"model": "large", "task": "audit"}, "derived_from": "p3"}},
+    {"parent": {"name": "p4", "value": 3, "unit": "count", "source": "conf.py:2", "date": "2026-12-30", "conditions": {"temp": "25C"}},
+     "child":  {"name": "c4", "value": 3, "unit": "count", "source": "derived", "date": "2026-12-30", "conditions": {"temp": "85C"}, "derived_from": "p4"}},
+    {"parent": {"name": "p5", "value": 120, "unit": "MB", "source": "conf.py:5", "date": "2026-12-30", "conditions": {"scope": "per-process"}},
+     "child":  {"name": "c5", "value": 120, "unit": "MB", "source": "derived", "date": "2026-12-30", "conditions": {}, "derived_from": "p5"}},
+    {"parent": {"name": "p6", "value": 30, "unit": "s", "source": "conf.py:1", "date": "2026-12-30", "conditions": {"Device": "Pi4"}},
+     "child":  {"name": "c6", "value": 30, "unit": "s", "source": "derived", "date": "2026-12-30", "conditions": {"device": "pi5"}, "derived_from": "p6"}}
+  ],
+  "unit_mismatch": [
+    {"parent": {"name": "u1", "value": 1.2, "unit": "mV/K", "source": "bench.txt:3", "date": "2026-12-30", "conditions": {"scope": "rig"}},
+     "child":  {"name": "v1", "value": 1.2, "unit": "V/K", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "rig"}, "derived_from": "u1"}},
+    {"parent": {"name": "u2", "value": 1000, "unit": "ms", "source": "bench.txt:2", "date": "2026-12-30", "conditions": {"scope": "rig"}},
+     "child":  {"name": "v2", "value": 1000, "unit": "s", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "rig"}, "derived_from": "u2"}},
+    {"parent": {"name": "u3", "value": 35.5, "unit": "%", "source": "bench.txt:1", "date": "2026-12-30", "conditions": {"scope": "rig"}},
+     "child":  {"name": "v3", "value": 35.5, "unit": "ratio", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "rig"}, "derived_from": "u3"}},
+    {"parent": {"name": "u4", "value": 120, "unit": "MB", "source": "conf.py:5", "date": "2026-12-30", "conditions": {"scope": "rig"}},
+     "child":  {"name": "v4", "value": 120, "unit": "ms", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "rig"}, "derived_from": "u4"}},
+    {"parent": {"name": "u5", "value": 2, "unit": "GiB", "source": "spec", "date": "2026-12-30", "conditions": {"scope": "rig"}},
+     "child":  {"name": "v5", "value": 2, "unit": "GB", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "rig"}, "derived_from": "u5"}},
+    {"parent": {"name": "u6", "value": 5, "unit": "W", "source": "meter", "date": "2026-12-30", "conditions": {"scope": "rig"}},
+     "child":  {"name": "v6", "value": 5, "unit": "V", "source": "derived", "date": "2026-12-30", "conditions": {"scope": "rig"}, "derived_from": "u6"}}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "artifacts": [
+    {
+      "file": "result.json",
+      "fields": [
+        {"path": "share", "unit": "ratio", "conditions": {"sample": "invented-lot-a"}, "ledger": "share_ledger"}
+      ]
+    }
+  ]
+}
