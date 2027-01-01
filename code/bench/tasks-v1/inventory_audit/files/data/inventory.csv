@@ -1,0 +1,7 @@
+sku,qty,status
+A1,4,in_stock
+B2,0,out
+C3,7,in_stock
+D4,2,in_stock
+E5,0,recalled
+F6,1,in_stock

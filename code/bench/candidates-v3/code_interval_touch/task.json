@@ -1,0 +1,10 @@
+{
+  "id": "code_interval_touch",
+  "family": "code",
+  "title": "Calendar busy blocks are wrong (4 files, half-open intervals)",
+  "brief": "The calendar helpers in timeparse.py, intervals.py, booking.py and report.py give wrong busy-block counts for some days. Fix the code so it follows every docstring and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "code_shared_retry_budget",
+  "family": "code",
+  "title": "Retries exceed the pool budget (budget.py, client.py, pool.py)",
+  "brief": "A Pool is supposed to cap retries across all of its clients, but it does not. Fix the code so it follows the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

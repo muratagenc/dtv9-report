@@ -1,0 +1,6 @@
+{
+  "log_level_num": 62,
+  "worker_count": 10,
+  "page_size": 4,
+  "flush_every_s": 5.5
+}

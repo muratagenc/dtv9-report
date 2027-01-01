@@ -1,0 +1,9 @@
+{
+  "id": "unique_stable",
+  "title": "Keep first-seen order when uniquifying a list",
+  "brief": "Fix unique.py so unique(items) returns items with duplicates removed, preserving first-seen order.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

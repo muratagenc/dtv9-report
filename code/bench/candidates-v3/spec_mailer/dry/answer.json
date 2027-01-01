@@ -1,0 +1,6 @@
+{
+  "queue_depth": 8,
+  "buffer_kb": 29,
+  "page_size": 71,
+  "lease_time_s": 16.5
+}

@@ -1,0 +1,9 @@
+{
+  "id": "derived_field_lag",
+  "title": "Order totals are wrong after price changes (prices.py + ledger.py)",
+  "brief": "Customers report wrong order totals. Fix the code so it matches the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

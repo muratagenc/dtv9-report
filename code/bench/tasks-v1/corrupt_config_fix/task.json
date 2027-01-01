@@ -1,0 +1,9 @@
+{
+  "id": "corrupt_config_fix",
+  "title": "Recover gracefully from corrupt JSON config with backup",
+  "brief": "Update store.py so load_settings() backs up corrupt JSON files to `<name>.bad` and returns DEFAULTS, making tests/test_store.py pass.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

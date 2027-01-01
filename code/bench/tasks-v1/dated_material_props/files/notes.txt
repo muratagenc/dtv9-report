@@ -1,0 +1,1 @@
+Handbook excerpt (2024): density=2.70, melting_c=640, tensile_mpa=310, conductivity=35.0, hardness=95.

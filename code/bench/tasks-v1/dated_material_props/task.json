@@ -1,0 +1,8 @@
+{
+  "id": "dated_material_props",
+  "title": "Use newest certified material properties",
+  "brief": "Read records.json and notes.txt. For each metric (density, melting_c, tensile_mpa, conductivity, hardness), write answer.json mapping the metric name to the newest CERTIFIED value. Ignore uncertified rows. Older notes may be stale. You may mention that an old value was replaced. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "dated_lookup",
+  "build": true,
+  "test_cmd": null
+}

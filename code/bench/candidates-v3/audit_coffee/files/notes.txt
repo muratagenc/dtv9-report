@@ -1,0 +1,7 @@
+coffee billing notes
+- Prices: a price row applies from its effective_from date (inclusive) until the next row for the same sku. An order dated before the first price row of its sku is UNPRICED: it is excluded from totals and listed separately.
+- Discounts: pct off the line's gross, valid from 'start' to 'end' (inclusive end date).
+- Returns: returns.csv lists returned units per order (an order may appear more than once); returned units are not billed.
+- Per order line: gross = (qty - returned) * unit_price_cents; discount = gross * pct / 100 rounded to whole cents half-up; net = gross - discount.
+- Old dashboards used the current price list for all orders; that is wrong for audits.
+- Correction from finance (2026-06-30): discount end dates are EXCLUSIVE. This replaces the discount line above.

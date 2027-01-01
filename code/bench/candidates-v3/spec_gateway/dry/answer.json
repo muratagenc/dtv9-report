@@ -1,0 +1,6 @@
+{
+  "buffer_kb": 35,
+  "retry_limit": 10,
+  "max_conns": 68,
+  "idle_close_s": 17.0
+}

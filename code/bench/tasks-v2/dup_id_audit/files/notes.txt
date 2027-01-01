@@ -1,0 +1,1 @@
+Quick check from last week: item count = number of rows, units = sum of the qty column. (Done by hand, not re-checked.)

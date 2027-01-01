@@ -1,0 +1,30 @@
+{
+  "project": "office move",
+  "items": [
+    {
+      "id": "movers",
+      "cost_usd": 1200,
+      "source": "invoice 4411"
+    },
+    {
+      "id": "boxes",
+      "cost_usd": 350,
+      "source": "quote Q-17"
+    },
+    {
+      "id": "hosting",
+      "cost_usd": 0,
+      "source": ""
+    },
+    {
+      "id": "cleaning",
+      "cost_usd": 80,
+      "source": null
+    },
+    {
+      "id": "network",
+      "cost_usd": 600,
+      "source": "invoice 4420"
+    }
+  ]
+}

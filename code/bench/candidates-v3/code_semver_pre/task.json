@@ -1,0 +1,10 @@
+{
+  "id": "code_semver_pre",
+  "family": "code",
+  "title": "Version ordering is wrong for some releases (ver.py, sortver.py)",
+  "brief": "newest() in sortver.py picks the wrong version for some inputs. Fix the code so it follows the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

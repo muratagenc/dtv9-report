@@ -1,0 +1,52 @@
+dns_cache configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+queue_depth = 58
+timeout = 9000
+buffer_kb = 80
+max_conns = 83
+backoff_cap = 37500
+worker_count = 83
+idle_close = 21000
+heartbeat = 15500
+page_size = 45
+flush_every = 28000
+batch_size = 71
+retry_limit = 21
+
+# dns_cache note 1: operators should review dashboards weekly; this line has no parameter.
+# dns_cache note 2: operators should review dashboards weekly; this line has no parameter.
+# dns_cache note 3: operators should review dashboards weekly; this line has no parameter.
+# dns_cache note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+retry_limit = 52
+worker_count = 38
+timeout = 19500
+max_conns = 5
+queue_depth = 63
+heartbeat = 23000
+
+# dns_cache note 5: operators should review dashboards weekly; this line has no parameter.
+# dns_cache note 6: operators should review dashboards weekly; this line has no parameter.
+# dns_cache note 7: operators should review dashboards weekly; this line has no parameter.
+# dns_cache note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+buffer_kb = 36
+backoff_cap = 26000
+retry_limit = 44
+worker_count = 14
+idle_close = 18000
+timeout = 13000
+page_size = 55
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: retry_limit = 55
+- profile B: queue_depth = 92
+- all profiles: timeout above stays in milliseconds (no change).
+

@@ -1,0 +1,52 @@
+indexer configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+idle_close = 6000
+queue_depth = 13
+flush_every = 9000
+backoff_cap = 3000
+worker_count = 41
+batch_size = 59
+buffer_kb = 89
+heartbeat = 12500
+timeout = 45000
+retry_limit = 34
+lease_time = 40000
+max_conns = 51
+
+# indexer note 1: operators should review dashboards weekly; this line has no parameter.
+# indexer note 2: operators should review dashboards weekly; this line has no parameter.
+# indexer note 3: operators should review dashboards weekly; this line has no parameter.
+# indexer note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+retry_limit = 16
+backoff_cap = 9000
+queue_depth = 5
+idle_close = 14500
+batch_size = 62
+flush_every = 35500
+
+# indexer note 5: operators should review dashboards weekly; this line has no parameter.
+# indexer note 6: operators should review dashboards weekly; this line has no parameter.
+# indexer note 7: operators should review dashboards weekly; this line has no parameter.
+# indexer note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+idle_close = 12500
+max_conns = 26
+flush_every = 22000
+worker_count = 79
+heartbeat = 28500
+buffer_kb = 26
+queue_depth = 56
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: retry_limit = 21
+- profile B: queue_depth = 19
+- all profiles: idle_close above stays in milliseconds (no change).
+

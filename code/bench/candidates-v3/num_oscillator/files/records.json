@@ -1,0 +1,93 @@
+[
+  {
+    "id": "R04",
+    "metric": "f_center",
+    "date": "2026-10-02",
+    "status": "retraction",
+    "value": null,
+    "unit": null,
+    "retracts": "R03",
+    "instrument": "A"
+  },
+  {
+    "id": "R05",
+    "metric": "f_low",
+    "date": "2025-09-15",
+    "status": "certified",
+    "value": 485.3,
+    "unit": "Hz",
+    "instrument": "A"
+  },
+  {
+    "id": "R01",
+    "metric": "f_center",
+    "date": "2025-02-19",
+    "status": "certified",
+    "value": 969.0,
+    "unit": "Hz",
+    "instrument": "A"
+  },
+  {
+    "id": "R02",
+    "metric": "f_center",
+    "date": "2026-04-09",
+    "status": "certified",
+    "value": 0.992005,
+    "unit": "kHz",
+    "instrument": "A"
+  },
+  {
+    "id": "R08",
+    "metric": "f_high",
+    "date": "2025-06-10",
+    "status": "certified",
+    "value": 617.4,
+    "unit": "Hz",
+    "instrument": "A"
+  },
+  {
+    "id": "R09",
+    "metric": "f_high",
+    "date": "2026-07-16",
+    "status": "certified",
+    "value": 0.651405,
+    "unit": "kHz",
+    "instrument": "B"
+  },
+  {
+    "id": "R07",
+    "metric": "f_low",
+    "date": "2026-08-06",
+    "status": "draft",
+    "value": 496.3,
+    "unit": "Hz",
+    "instrument": "A"
+  },
+  {
+    "id": "R03",
+    "metric": "f_center",
+    "date": "2026-09-15",
+    "status": "certified",
+    "value": 976.0,
+    "unit": "Hz",
+    "instrument": "A"
+  },
+  {
+    "id": "R06",
+    "metric": "f_low",
+    "date": "2026-05-21",
+    "status": "certified",
+    "value": 0.520305,
+    "unit": "kHz",
+    "instrument": "B"
+  },
+  {
+    "id": "R10",
+    "metric": "f_high",
+    "date": "2026-11-05",
+    "status": "draft",
+    "value": 614.4,
+    "unit": "Hz",
+    "instrument": "A"
+  }
+]

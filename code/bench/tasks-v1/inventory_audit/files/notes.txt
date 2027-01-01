@@ -1,0 +1,1 @@
+Floor note: E5 is still sellable and B2 was restocked. Treat both as in_stock.

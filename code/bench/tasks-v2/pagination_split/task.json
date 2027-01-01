@@ -1,0 +1,9 @@
+{
+  "id": "pagination_split",
+  "title": "Pages skip and lose items (pager.py + api.py)",
+  "brief": "Users see the wrong first page and lose items at the end of lists. Fix the code so it matches the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

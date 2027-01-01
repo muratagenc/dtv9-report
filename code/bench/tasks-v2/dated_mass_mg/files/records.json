@@ -1,0 +1,52 @@
+[
+  {
+    "metric": "dose",
+    "date": "2024-01-15",
+    "status": "certified",
+    "value": 850,
+    "unit": "mg"
+  },
+  {
+    "metric": "fill",
+    "date": "2026-07-01",
+    "status": "certified",
+    "value": 2.4,
+    "unit": "g"
+  },
+  {
+    "metric": "tolerance",
+    "date": "2024-01-15",
+    "status": "certified",
+    "value": 25,
+    "unit": "mg"
+  },
+  {
+    "metric": "dose",
+    "date": "2026-07-01",
+    "status": "certified",
+    "value": 0.92,
+    "unit": "g"
+  },
+  {
+    "metric": "fill",
+    "date": "2024-01-15",
+    "status": "certified",
+    "value": 2500,
+    "unit": "mg"
+  },
+  {
+    "metric": "dose",
+    "date": "2026-10-10",
+    "status": "uncertified",
+    "value": 1,
+    "unit": "g",
+    "note": "draft label"
+  },
+  {
+    "metric": "tolerance",
+    "date": "2026-07-01",
+    "status": "certified",
+    "value": 0.03,
+    "unit": "g"
+  }
+]

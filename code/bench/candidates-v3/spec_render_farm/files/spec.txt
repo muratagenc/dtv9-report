@@ -1,0 +1,52 @@
+render_farm configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+timeout = 36500
+backoff_cap = 28500
+batch_size = 65
+queue_depth = 28
+max_conns = 34
+idle_close = 9500
+flush_every = 16000
+worker_count = 44
+page_size = 25
+retry_limit = 16
+lease_time = 17000
+heartbeat = 17500
+
+# render_farm note 1: operators should review dashboards weekly; this line has no parameter.
+# render_farm note 2: operators should review dashboards weekly; this line has no parameter.
+# render_farm note 3: operators should review dashboards weekly; this line has no parameter.
+# render_farm note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+heartbeat = 14000
+backoff_cap = 24500
+idle_close = 4000
+worker_count = 11
+batch_size = 4
+retry_limit = 47
+
+# render_farm note 5: operators should review dashboards weekly; this line has no parameter.
+# render_farm note 6: operators should review dashboards weekly; this line has no parameter.
+# render_farm note 7: operators should review dashboards weekly; this line has no parameter.
+# render_farm note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+retry_limit = 39
+timeout = 31500
+worker_count = 14
+batch_size = 33
+lease_time = 42500
+page_size = 83
+flush_every = 44500
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: worker_count = 14
+- profile B: batch_size = 21
+- all profiles: timeout above stays in milliseconds (no change).
+

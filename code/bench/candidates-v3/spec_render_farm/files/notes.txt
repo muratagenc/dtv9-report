@@ -1,0 +1,1 @@
+Summary from the old wiki (rev 3): profile A uses worker_count = 11 and batch_size = 21.

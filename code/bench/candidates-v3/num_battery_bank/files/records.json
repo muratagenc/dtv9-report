@@ -1,0 +1,93 @@
+[
+  {
+    "id": "R02",
+    "metric": "capacity",
+    "date": "2026-04-01",
+    "status": "certified",
+    "value": 0.892005,
+    "unit": "kWh",
+    "instrument": "A"
+  },
+  {
+    "id": "R03",
+    "metric": "capacity",
+    "date": "2026-09-15",
+    "status": "certified",
+    "value": 891.0,
+    "unit": "Wh",
+    "instrument": "A"
+  },
+  {
+    "id": "R05",
+    "metric": "reserve",
+    "date": "2025-01-10",
+    "status": "certified",
+    "value": 702.2,
+    "unit": "Wh",
+    "instrument": "A"
+  },
+  {
+    "id": "R09",
+    "metric": "cutoff_energy",
+    "date": "2026-07-10",
+    "status": "certified",
+    "value": 0.143705,
+    "unit": "kWh",
+    "instrument": "B"
+  },
+  {
+    "id": "R04",
+    "metric": "capacity",
+    "date": "2026-10-02",
+    "status": "retraction",
+    "value": null,
+    "unit": null,
+    "retracts": "R03",
+    "instrument": "A"
+  },
+  {
+    "id": "R10",
+    "metric": "cutoff_energy",
+    "date": "2026-11-01",
+    "status": "draft",
+    "value": 132.7,
+    "unit": "Wh",
+    "instrument": "A"
+  },
+  {
+    "id": "R07",
+    "metric": "reserve",
+    "date": "2026-08-03",
+    "status": "draft",
+    "value": 713.2,
+    "unit": "Wh",
+    "instrument": "A"
+  },
+  {
+    "id": "R01",
+    "metric": "capacity",
+    "date": "2025-04-14",
+    "status": "certified",
+    "value": 884.0,
+    "unit": "Wh",
+    "instrument": "A"
+  },
+  {
+    "id": "R08",
+    "metric": "cutoff_energy",
+    "date": "2025-02-12",
+    "status": "certified",
+    "value": 135.7,
+    "unit": "Wh",
+    "instrument": "A"
+  },
+  {
+    "id": "R06",
+    "metric": "reserve",
+    "date": "2026-05-28",
+    "status": "certified",
+    "value": 0.722205,
+    "unit": "kWh",
+    "instrument": "B"
+  }
+]

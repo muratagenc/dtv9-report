@@ -1,0 +1,1 @@
+Calibration sticker (2024): offset=0.40, gain=1.10, noise=0.08, drift=0.020, range=50.

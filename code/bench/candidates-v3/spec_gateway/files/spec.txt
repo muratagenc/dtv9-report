@@ -1,0 +1,52 @@
+gateway configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+max_conns = 68
+idle_close = 17000
+log_level_num = 77
+buffer_kb = 10
+retry_limit = 10
+heartbeat = 32000
+lease_time = 43000
+worker_count = 53
+timeout = 38000
+queue_depth = 5
+batch_size = 81
+backoff_cap = 43000
+
+# gateway note 1: operators should review dashboards weekly; this line has no parameter.
+# gateway note 2: operators should review dashboards weekly; this line has no parameter.
+# gateway note 3: operators should review dashboards weekly; this line has no parameter.
+# gateway note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+buffer_kb = 29
+batch_size = 67
+retry_limit = 10
+heartbeat = 44500
+lease_time = 42000
+timeout = 3000
+
+# gateway note 5: operators should review dashboards weekly; this line has no parameter.
+# gateway note 6: operators should review dashboards weekly; this line has no parameter.
+# gateway note 7: operators should review dashboards weekly; this line has no parameter.
+# gateway note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+buffer_kb = 84
+retry_limit = 54
+backoff_cap = 2000
+queue_depth = 14
+log_level_num = 46
+max_conns = 78
+batch_size = 25
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: buffer_kb = 35
+- profile B: retry_limit = 40
+- all profiles: idle_close above stays in milliseconds (no change).
+

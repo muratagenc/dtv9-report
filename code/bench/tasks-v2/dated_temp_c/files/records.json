@@ -1,0 +1,52 @@
+[
+  {
+    "metric": "max_temp",
+    "date": "2025-02-11",
+    "status": "certified",
+    "value": 80,
+    "unit": "degC"
+  },
+  {
+    "metric": "max_temp",
+    "date": "2026-06-03",
+    "status": "certified",
+    "value": 358.15,
+    "unit": "K"
+  },
+  {
+    "metric": "min_temp",
+    "date": "2026-06-03",
+    "status": "certified",
+    "value": 233.15,
+    "unit": "K"
+  },
+  {
+    "metric": "alarm",
+    "date": "2025-02-11",
+    "status": "certified",
+    "value": 70,
+    "unit": "degC"
+  },
+  {
+    "metric": "min_temp",
+    "date": "2025-02-11",
+    "status": "certified",
+    "value": -30,
+    "unit": "degC"
+  },
+  {
+    "metric": "alarm",
+    "date": "2026-06-03",
+    "status": "certified",
+    "value": 348.15,
+    "unit": "K"
+  },
+  {
+    "metric": "max_temp",
+    "date": "2026-10-01",
+    "status": "uncertified",
+    "value": 194,
+    "unit": "degF",
+    "note": "distributor sheet"
+  }
+]

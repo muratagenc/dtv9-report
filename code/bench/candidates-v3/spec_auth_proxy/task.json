@@ -1,0 +1,9 @@
+{
+  "id": "spec_auth_proxy",
+  "family": "spec",
+  "title": "auth_proxy: effective profile A settings (inheritance + errata)",
+  "brief": "Read spec.txt and notes.txt. Give the effective configuration of PROFILE A for page_size, batch_size and worker_count (numbers as in the spec) and idle_close in SECONDS as key idle_close_s. Write answer.json with exactly those four keys. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "spec_lookup",
+  "build": true,
+  "test_cmd": null
+}

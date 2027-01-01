@@ -13,7 +13,8 @@ bound to a verified ledger; validated replies with a round deadline; operation w
 single member that plays every role in separate calls; a local model chosen for the machine's hardware and for the
 task, pulled, loaded and unloaded automatically; and a per-model cost report with dated, self-refreshing prices.
 Measured so far: the evidence and ledger checks caught every seeded fault with no false alarm on clean fixtures; a
-first live smoke run scored 9/9 (at ceiling); a pre-registered test of a round deadline was **inconclusive** (mean
+first live smoke run scored 9/9 (at ceiling); a first difficulty check found the generated level-3 items at ceiling for a
+single strong model (11/12), so difficulty must rise before the comparison; a pre-registered test of a round deadline was **inconclusive** (mean
 wall time -14%, 95% CI [-183 s, +14 s], quality 9/10 in both arms). **The four-skill comparison has not been run
 yet**; it is specified here before any run and will be reported in v0.2, whatever the outcome.
 
@@ -30,15 +31,14 @@ invented files, and headline numbers that nobody recomputed.
 | Area | dtv8 | dtv9 |
 |---|---|---|
 | Benchmark | ad-hoc live tests | paired harness: same tasks for every engine, engine order rotated, hashed frozen task sets, bootstrap CI, measured vs estimated tokens kept apart |
-| Evidence | a fact-checker's word | a claim is `verified` only if code resolves its evidence: the cited file line exists and contains the value, or a command output stored in this run contains it |
+| Evidence | a fact-checker's word | a claim is `verified` only if code resolves its evidence: the cited file line exists and contains the value, a URL fetched in this run contains the value and its date, or a command output stored in this run contains it |
 | Result numbers | free text | every numeric field of a declared result schema must bind to a verified ledger entry with matching unit and scope |
 | Replies | any text accepted | empty, tool-markup and over-long replies are rejected and re-asked (at most 2 retries); optional round deadline closes a round on a validated quorum, late replies are kept as late reviews |
-| Team size | fixed roster; required members | works with whoever is online. A lone member plays leader, critic, fact-checker, builder and reviewer, each in a separate fresh call with the role's own instructions; results say "reduced team" and "self-reviewed" |
-| Local model | fixed model | best model that fits the hardware (size and RAM budget) and the task (vision, summarizing, code, reasoning, general); found among installed Ollama models or on Hugging Face (trusted publishers), pulled (at most one per session), loaded, and unloaded at the end (never a model another program loaded) |
+| Team size | runs while one outside member is online, but a lone member's build goes unreviewed ("Nobody besides the builder is available to verify the build") and the session stops if only the local model is left | works with whoever is online. A lone member plays leader, critic, fact-checker, builder and reviewer, each in a separate fresh call with the role's own instructions; results say "reduced team" and "self-reviewed" |
+| Local model | one configured model | best model that fits the hardware (size and RAM budget) and the task (vision, summarizing, code, reasoning, general); found among installed Ollama models or on Hugging Face (trusted publishers), pulled (at most one per session), loaded, and unloaded at the end (never a model another program loaded) |
 | Cost | not reported | per member per session: calls, tokens (measured or estimated, labelled), USD as reported by the CLI or from a dated price table read from the vendors' pages and refreshed weekly (a change above 5x is held for a human); local models $0 |
 
-Each change was built in its own step, with tests (the suite has 777 unit tests, all passing), and reviewed by at least
-two of the three "boss" models (Claude, Grok, Gemini). Every review, its verdict and how each point was resolved are in
+Each change was built in its own step with tests (777 unit tests on 2027-01-01, all passing in the project; 776 in this snapshot, which leaves out one private rules file; `results/unit-tests-20270101.txt`). The plan was reviewed by Grok and Gemini; the builds were reviewed by Claude and, for the latest step, by Grok (Gemini was out of quota). Every review, its verdict and how each point was resolved are in
 the project's `debate/` records; disagreements are recorded, not hidden (for example, Grok asked for automatic model
 downloads to be off by default; the owner had asked for them to be automatic, so they stay on with safeguards).
 
@@ -77,10 +77,10 @@ The benchmark was designed by Claude, reviewed by Gemini (FIX FIRST, 7 changes) 
 
 **Evidence and ledger checks (steps 2 and 3).** On seeded-fault fixtures (fake citations, zero costs, values moved
 between unlike conditions, unrelated bindings, forged rows) every fault was caught, with zero false alarms on the
-clean fixtures. These are fixture results; the catch rate on real builds has not been measured.
+clean fixtures. These are fixture results; the catch rate on real builds has not been measured. Binding a number to a ledger entry is not proof that the number is true, and schemas written by someone other than the builder have not been tested.
 
 **Live smoke run (step 1).** The first live run of the harness scored 9/9 correct; the tasks were at ceiling, so it
-shows the harness works, not that any engine is better. Harder task tiers were then added.
+shows the harness works, not that any engine is better. Harder task tiers were then added; the step 1 gate (a live single-model run with a 30-70% pass rate on the harder tier) is still open.
 
 **Round deadline (step 4, pre-registered).** Ten hard programming-contest tasks, two arms (deadline on / off):
 
@@ -89,13 +89,28 @@ shows the harness works, not that any engine is better. Harder task tiers were t
 | No invalid reply accepted | 0 accepted; 0 tool-markup lines in 20 transcripts | pass |
 | At most 2 retries per reply | no retry was needed (path not exercised live) | pass, untested |
 | Deadline arm faster, CI below 0 | 435 s vs 508 s mean (-14%); 95% CI [-183 s, +14 s] | not met: inconclusive |
-| Quality not lower | 9/10 vs 9/10, no discordant task | no harm seen, uninformative |
+| Quality not lower | 9/10 vs 9/10, no discordant task; tasks at ceiling, likely inside the members' training period, web search on in both arms | no harm seen, uninformative |
 
 The team was degraded during that run (one vendor hit its weekly limit midway; another seat failed in 17 of 20
-sessions), in both arms alike. The deadline stays off by default.
+sessions); the arms were mostly, not exactly, alike. The deadline stays off by default (`round_deadline: 0`).
+
+**First difficulty check of the generated items (2027-01-01).** One model (Claude Opus 5.5, single call, no tools, all
+files in the prompt) on 12 freshly generated development items at difficulty level 3 of 4:
+
+| Skill | Items | Solved | Note |
+|---|---|---|---|
+| S1 reasoning (grid, trace, count, path) | 4 | 4 | |
+| S2 groundedness (2 answerable, 2 traps) | 4 | 3 | the miss: right value, one required source not cited |
+| S4 planning | 4 | 4 | all plans optimal |
+| **Total** | 12 | **11** | API-equivalent cost $1.17 (reported by the CLI) |
+
+So level 3 is at ceiling for a strong single model (11/12): items this easy cannot separate dtv9 from dtv8. Before
+the release run, difficulty will be raised until the single model solves 30-70% of development items (design v2.1,
+rule G6). S3 (memory) needs the three-session harness and was not in this check. Per-item records:
+`results/calibration-dev-level3-20270101.json`.
 
 **The four-skill comparison: not run yet.** Nothing in this report claims that dtv9 is better than dtv8 at the four
-skills. The generators and graders are in `code/gen/` and `code/dtv9/skills.py`; release seeds and hashes will be
+skills. The generators and graders are in `code/bench/gen/` and `code/dtv9/skills.py`; release seeds and hashes will be
 frozen before the run.
 
 ## 5. Limitations
@@ -104,8 +119,7 @@ frozen before the run.
 - Fixture results (steps 2 and 3) do not show real-world catch rates.
 - Self-played roles (one member) are not independent review.
 - Costs use list prices read on 2027-01-01; subscription seats are shown as API-equivalent dollars, not as money paid.
-- The authors include the models whose team is evaluated; every number here comes from code, logs or graders, not
-  from a model's judgement, and the benchmark rules were fixed before any run for that reason.
+- The authors include the models whose team is evaluated. The measured numbers here come from code, logs or graders, not from a model's judgement, and the benchmark rules were fixed before any run for that reason. This report was reviewed by Grok before release (`results/review-grok-paper-v0.1.md`).
 
 ## 6. Next (v0.2)
 

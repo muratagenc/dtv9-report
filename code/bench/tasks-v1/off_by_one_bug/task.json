@@ -1,0 +1,9 @@
+{
+  "id": "off_by_one_bug",
+  "title": "Fix off-by-one discount boundary bug",
+  "brief": "Fix the off-by-one bug in billing.py so orders of $100 or more receive 10% off and all tests pass.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

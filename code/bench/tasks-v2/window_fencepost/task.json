@@ -1,0 +1,9 @@
+{
+  "id": "window_fencepost",
+  "title": "Event counts per time window are wrong (filter.py + stats.py)",
+  "brief": "buckets() in stats.py gives wrong counts. Fix the code so it matches the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

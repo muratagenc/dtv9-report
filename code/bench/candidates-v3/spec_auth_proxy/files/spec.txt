@@ -1,0 +1,52 @@
+auth_proxy configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+batch_size = 32
+idle_close = 24500
+backoff_cap = 43000
+worker_count = 75
+heartbeat = 8000
+page_size = 23
+log_level_num = 34
+timeout = 14500
+queue_depth = 59
+retry_limit = 29
+flush_every = 40500
+lease_time = 15000
+
+# auth_proxy note 1: operators should review dashboards weekly; this line has no parameter.
+# auth_proxy note 2: operators should review dashboards weekly; this line has no parameter.
+# auth_proxy note 3: operators should review dashboards weekly; this line has no parameter.
+# auth_proxy note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+page_size = 80
+timeout = 30000
+lease_time = 23500
+heartbeat = 2500
+batch_size = 50
+idle_close = 14000
+
+# auth_proxy note 5: operators should review dashboards weekly; this line has no parameter.
+# auth_proxy note 6: operators should review dashboards weekly; this line has no parameter.
+# auth_proxy note 7: operators should review dashboards weekly; this line has no parameter.
+# auth_proxy note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+queue_depth = 19
+log_level_num = 45
+idle_close = 41500
+worker_count = 32
+heartbeat = 25500
+flush_every = 34500
+backoff_cap = 18000
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: page_size = 84
+- profile B: batch_size = 66
+- all profiles: idle_close above stays in milliseconds (no change).
+

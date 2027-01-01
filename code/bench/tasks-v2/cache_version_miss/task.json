@@ -1,0 +1,9 @@
+{
+  "id": "cache_version_miss",
+  "title": "Cache returns the wrong version (cache.py + helper.py)",
+  "brief": "Cache.get() sometimes returns an object for a different version than the one requested. Fix the code so it matches the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

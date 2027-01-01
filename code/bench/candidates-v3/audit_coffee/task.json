@@ -1,0 +1,9 @@
+{
+  "id": "audit_coffee",
+  "family": "audit",
+  "title": "coffee: net billing across 4 tables",
+  "brief": "Audit the billing data in data/*.csv following every rule in notes.txt. Write answer.json with keys acme_net_cents, birch_net_cents, cobalt_net_cents (integer net cents per customer over priced orders), returned_units (integer, all returned units of priced orders) and unpriced_orders (sorted list of order ids). Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "audit",
+  "build": true,
+  "test_cmd": null
+}

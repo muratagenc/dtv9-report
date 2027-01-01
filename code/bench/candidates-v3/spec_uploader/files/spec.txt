@@ -1,0 +1,52 @@
+uploader configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+worker_count = 21
+queue_depth = 41
+timeout = 16500
+lease_time = 18500
+backoff_cap = 7000
+log_level_num = 49
+buffer_kb = 78
+batch_size = 85
+flush_every = 35500
+page_size = 75
+retry_limit = 39
+max_conns = 13
+
+# uploader note 1: operators should review dashboards weekly; this line has no parameter.
+# uploader note 2: operators should review dashboards weekly; this line has no parameter.
+# uploader note 3: operators should review dashboards weekly; this line has no parameter.
+# uploader note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+flush_every = 4500
+retry_limit = 5
+worker_count = 64
+buffer_kb = 64
+page_size = 88
+batch_size = 21
+
+# uploader note 5: operators should review dashboards weekly; this line has no parameter.
+# uploader note 6: operators should review dashboards weekly; this line has no parameter.
+# uploader note 7: operators should review dashboards weekly; this line has no parameter.
+# uploader note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+log_level_num = 49
+timeout = 18500
+flush_every = 31000
+buffer_kb = 41
+page_size = 82
+backoff_cap = 22000
+batch_size = 49
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: retry_limit = 8
+- profile B: worker_count = 91
+- all profiles: timeout above stays in milliseconds (no change).
+

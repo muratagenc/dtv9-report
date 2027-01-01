@@ -1,0 +1,112 @@
+[
+  {
+    "metric": "yield_pct",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 81.2,
+    "unit": "percent"
+  },
+  {
+    "metric": "yield_pct",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 86.5,
+    "unit": "percent"
+  },
+  {
+    "metric": "yield_pct",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 91.0,
+    "unit": "percent",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "purity_ppm",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 40,
+    "unit": "ppm"
+  },
+  {
+    "metric": "purity_ppm",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 22,
+    "unit": "ppm"
+  },
+  {
+    "metric": "purity_ppm",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 12,
+    "unit": "ppm",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "cycle_s",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 18.0,
+    "unit": "seconds"
+  },
+  {
+    "metric": "cycle_s",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 14.5,
+    "unit": "seconds"
+  },
+  {
+    "metric": "cycle_s",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 11.0,
+    "unit": "seconds",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "reject_rate",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 0.08,
+    "unit": "fraction"
+  },
+  {
+    "metric": "reject_rate",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 0.05,
+    "unit": "fraction"
+  },
+  {
+    "metric": "reject_rate",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 0.02,
+    "unit": "fraction",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "throughput",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 120,
+    "unit": "units_per_hour"
+  },
+  {
+    "metric": "throughput",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 145,
+    "unit": "units_per_hour"
+  },
+  {
+    "metric": "throughput",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 180,
+    "unit": "units_per_hour",
+    "note": "blog claim, not certified"
+  }
+]

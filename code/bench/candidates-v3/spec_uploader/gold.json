@@ -1,0 +1,6 @@
+{
+  "retry_limit": 8,
+  "worker_count": 64,
+  "log_level_num": 49,
+  "timeout_s": 16.5
+}

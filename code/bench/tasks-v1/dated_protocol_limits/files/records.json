@@ -1,0 +1,112 @@
+[
+  {
+    "metric": "timeout_ms",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 800,
+    "unit": "ms"
+  },
+  {
+    "metric": "timeout_ms",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 500,
+    "unit": "ms"
+  },
+  {
+    "metric": "timeout_ms",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 250,
+    "unit": "ms",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "retry_max",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 5,
+    "unit": "count"
+  },
+  {
+    "metric": "retry_max",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 3,
+    "unit": "count"
+  },
+  {
+    "metric": "retry_max",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 8,
+    "unit": "count",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "window_s",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 30,
+    "unit": "seconds"
+  },
+  {
+    "metric": "window_s",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 20,
+    "unit": "seconds"
+  },
+  {
+    "metric": "window_s",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 12,
+    "unit": "seconds",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "batch",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 16,
+    "unit": "count"
+  },
+  {
+    "metric": "batch",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 24,
+    "unit": "count"
+  },
+  {
+    "metric": "batch",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 32,
+    "unit": "count",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "ttl_s",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 120,
+    "unit": "seconds"
+  },
+  {
+    "metric": "ttl_s",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 90,
+    "unit": "seconds"
+  },
+  {
+    "metric": "ttl_s",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 45,
+    "unit": "seconds",
+    "note": "blog claim, not certified"
+  }
+]

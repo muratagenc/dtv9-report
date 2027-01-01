@@ -1,0 +1,6 @@
+{
+  "buffer_kb": 71,
+  "retry_limit": 73,
+  "max_conns": 16,
+  "heartbeat_s": 30000
+}

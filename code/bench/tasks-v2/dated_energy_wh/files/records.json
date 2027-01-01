@@ -1,0 +1,68 @@
+[
+  {
+    "metric": "capacity",
+    "date": "2026-03-02",
+    "status": "certified",
+    "value": 13.5,
+    "unit": "kWh"
+  },
+  {
+    "metric": "daily_use",
+    "date": "2024-05-10",
+    "status": "certified",
+    "value": 4200,
+    "unit": "Wh"
+  },
+  {
+    "metric": "capacity",
+    "date": "2026-09-14",
+    "status": "uncertified",
+    "value": 15000,
+    "unit": "Wh",
+    "note": "vendor brochure"
+  },
+  {
+    "metric": "standby",
+    "date": "2026-03-02",
+    "status": "certified",
+    "value": 0.095,
+    "unit": "kWh"
+  },
+  {
+    "metric": "capacity",
+    "date": "2024-05-10",
+    "status": "certified",
+    "value": 12000,
+    "unit": "Wh"
+  },
+  {
+    "metric": "daily_use",
+    "date": "2026-09-14",
+    "status": "uncertified",
+    "value": 3000,
+    "unit": "Wh",
+    "note": "forum post"
+  },
+  {
+    "metric": "standby",
+    "date": "2024-05-10",
+    "status": "certified",
+    "value": 120,
+    "unit": "Wh"
+  },
+  {
+    "metric": "daily_use",
+    "date": "2026-03-02",
+    "status": "certified",
+    "value": 3.8,
+    "unit": "kWh"
+  },
+  {
+    "metric": "standby",
+    "date": "2026-09-14",
+    "status": "uncertified",
+    "value": 50,
+    "unit": "Wh",
+    "note": "vendor brochure"
+  }
+]

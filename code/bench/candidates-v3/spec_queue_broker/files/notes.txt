@@ -1,0 +1,1 @@
+Summary from the old wiki (rev 3): profile A uses buffer_kb = 71 and retry_limit = 73.

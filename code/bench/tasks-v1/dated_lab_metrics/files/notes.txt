@@ -1,0 +1,1 @@
+Lab whiteboard (2024): current best yield_pct=81.2, purity_ppm=40, cycle_s=18.0, reject_rate=0.08, throughput=120.

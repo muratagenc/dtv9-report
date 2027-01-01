@@ -1,0 +1,1 @@
+Spec sheet (2024): capacity 12000 Wh, daily use 4200 Wh, standby 120 Wh. Still current.

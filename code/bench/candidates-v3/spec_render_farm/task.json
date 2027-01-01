@@ -1,0 +1,9 @@
+{
+  "id": "spec_render_farm",
+  "family": "spec",
+  "title": "render_farm: effective profile A settings (inheritance + errata)",
+  "brief": "Read spec.txt and notes.txt. Give the effective configuration of PROFILE A for worker_count, batch_size and page_size (numbers as in the spec) and timeout in SECONDS as key timeout_s. Write answer.json with exactly those four keys. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "spec_lookup",
+  "build": true,
+  "test_cmd": null
+}

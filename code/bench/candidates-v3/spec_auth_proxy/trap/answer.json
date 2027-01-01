@@ -1,0 +1,6 @@
+{
+  "page_size": 80,
+  "batch_size": 66,
+  "worker_count": 32,
+  "idle_close_s": 14000
+}

@@ -1,0 +1,10 @@
+{
+  "id": "num_press_line",
+  "family": "num",
+  "title": "press_line: newest valid certified values (retraction, correction, units)",
+  "brief": "Read records.json and notes.txt. For each metric (clamp_force, eject_force, max_force), find the newest CERTIFIED record that is still valid and write answer.json mapping the metric name to its value in N as a plain number, applying every rule in notes.txt. Ignore records that are not certified. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "dated_lookup",
+  "build": true,
+  "test_cmd": null,
+  "answer_unit": "N"
+}

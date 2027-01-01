@@ -1,0 +1,93 @@
+[
+  {
+    "id": "R06",
+    "metric": "load_max",
+    "date": "2026-05-20",
+    "status": "certified",
+    "value": 0.226805,
+    "unit": "kg",
+    "instrument": "B"
+  },
+  {
+    "id": "R02",
+    "metric": "tare_max",
+    "date": "2026-04-05",
+    "status": "certified",
+    "value": 0.906305,
+    "unit": "kg",
+    "instrument": "A"
+  },
+  {
+    "id": "R05",
+    "metric": "load_max",
+    "date": "2025-05-12",
+    "status": "certified",
+    "value": 202.8,
+    "unit": "g",
+    "instrument": "A"
+  },
+  {
+    "id": "R09",
+    "metric": "load_min",
+    "date": "2026-07-10",
+    "status": "certified",
+    "value": 0.952405,
+    "unit": "kg",
+    "instrument": "B"
+  },
+  {
+    "id": "R07",
+    "metric": "load_max",
+    "date": "2026-08-01",
+    "status": "draft",
+    "value": 213.8,
+    "unit": "g",
+    "instrument": "A"
+  },
+  {
+    "id": "R01",
+    "metric": "tare_max",
+    "date": "2025-06-11",
+    "status": "certified",
+    "value": 876.3,
+    "unit": "g",
+    "instrument": "A"
+  },
+  {
+    "id": "R04",
+    "metric": "tare_max",
+    "date": "2026-10-02",
+    "status": "retraction",
+    "value": null,
+    "unit": null,
+    "retracts": "R03",
+    "instrument": "A"
+  },
+  {
+    "id": "R03",
+    "metric": "tare_max",
+    "date": "2026-09-17",
+    "status": "certified",
+    "value": 883.3,
+    "unit": "g",
+    "instrument": "A"
+  },
+  {
+    "id": "R08",
+    "metric": "load_min",
+    "date": "2025-04-13",
+    "status": "certified",
+    "value": 921.4,
+    "unit": "g",
+    "instrument": "A"
+  },
+  {
+    "id": "R10",
+    "metric": "load_min",
+    "date": "2026-11-04",
+    "status": "draft",
+    "value": 918.4,
+    "unit": "g",
+    "instrument": "A"
+  }
+]

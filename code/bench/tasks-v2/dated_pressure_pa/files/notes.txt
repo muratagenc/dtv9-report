@@ -1,0 +1,1 @@
+Datasheet rev A (2023): burst 2.0 MPa, operating 0.8 MPa, test 1.2 MPa.

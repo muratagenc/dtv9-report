@@ -1,0 +1,1 @@
+Ops card (2024): timeout_ms=800, retry_max=5, window_s=30, batch=16, ttl_s=120.

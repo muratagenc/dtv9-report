@@ -1,0 +1,6 @@
+{
+  "page_size": 83,
+  "buffer_kb": 16,
+  "max_conns": 11,
+  "flush_every_s": 39.5
+}

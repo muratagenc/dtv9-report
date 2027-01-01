@@ -1,0 +1,10 @@
+{
+  "id": "code_casefold_store",
+  "family": "code",
+  "title": "Key/value commands disagree about keys (keys.py, store.py, api.py)",
+  "brief": "Some commands in api.py treat the same key differently. Fix the code so it follows the key rules in keys.py and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

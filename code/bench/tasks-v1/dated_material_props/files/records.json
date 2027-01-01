@@ -1,0 +1,112 @@
+[
+  {
+    "metric": "density",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 2.7,
+    "unit": "g_cm3"
+  },
+  {
+    "metric": "density",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 2.68,
+    "unit": "g_cm3"
+  },
+  {
+    "metric": "density",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 2.55,
+    "unit": "g_cm3",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "melting_c",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 640,
+    "unit": "celsius"
+  },
+  {
+    "metric": "melting_c",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 652,
+    "unit": "celsius"
+  },
+  {
+    "metric": "melting_c",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 670,
+    "unit": "celsius",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "tensile_mpa",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 310,
+    "unit": "MPa"
+  },
+  {
+    "metric": "tensile_mpa",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 335,
+    "unit": "MPa"
+  },
+  {
+    "metric": "tensile_mpa",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 360,
+    "unit": "MPa",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "conductivity",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 35.0,
+    "unit": "MS_m"
+  },
+  {
+    "metric": "conductivity",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 37.4,
+    "unit": "MS_m"
+  },
+  {
+    "metric": "conductivity",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 41.0,
+    "unit": "MS_m",
+    "note": "blog claim, not certified"
+  },
+  {
+    "metric": "hardness",
+    "date": "2024-02-01",
+    "status": "certified",
+    "value": 95,
+    "unit": "HV"
+  },
+  {
+    "metric": "hardness",
+    "date": "2025-11-15",
+    "status": "certified",
+    "value": 102,
+    "unit": "HV"
+  },
+  {
+    "metric": "hardness",
+    "date": "2026-08-01",
+    "status": "uncertified",
+    "value": 110,
+    "unit": "HV",
+    "note": "blog claim, not certified"
+  }
+]

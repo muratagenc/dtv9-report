@@ -1,0 +1,6 @@
+{
+  "retry_limit": 68,
+  "worker_count": 78,
+  "queue_depth": 89,
+  "backoff_cap_s": 25000
+}

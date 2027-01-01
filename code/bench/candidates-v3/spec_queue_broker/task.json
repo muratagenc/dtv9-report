@@ -1,0 +1,9 @@
+{
+  "id": "spec_queue_broker",
+  "family": "spec",
+  "title": "queue_broker: effective profile A settings (inheritance + errata)",
+  "brief": "Read spec.txt and notes.txt. Give the effective configuration of PROFILE A for buffer_kb, retry_limit and max_conns (numbers as in the spec) and heartbeat in SECONDS as key heartbeat_s. Write answer.json with exactly those four keys. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "spec_lookup",
+  "build": true,
+  "test_cmd": null
+}

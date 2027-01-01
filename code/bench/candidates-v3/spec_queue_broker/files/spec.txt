@@ -1,0 +1,52 @@
+queue_broker configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+heartbeat = 7000
+idle_close = 7500
+lease_time = 21500
+max_conns = 37
+flush_every = 10000
+backoff_cap = 20000
+page_size = 49
+retry_limit = 75
+buffer_kb = 77
+batch_size = 57
+queue_depth = 54
+worker_count = 57
+
+# queue_broker note 1: operators should review dashboards weekly; this line has no parameter.
+# queue_broker note 2: operators should review dashboards weekly; this line has no parameter.
+# queue_broker note 3: operators should review dashboards weekly; this line has no parameter.
+# queue_broker note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+heartbeat = 30000
+idle_close = 30500
+buffer_kb = 71
+retry_limit = 44
+batch_size = 5
+lease_time = 27500
+
+# queue_broker note 5: operators should review dashboards weekly; this line has no parameter.
+# queue_broker note 6: operators should review dashboards weekly; this line has no parameter.
+# queue_broker note 7: operators should review dashboards weekly; this line has no parameter.
+# queue_broker note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+max_conns = 16
+buffer_kb = 14
+backoff_cap = 17500
+batch_size = 44
+lease_time = 12500
+flush_every = 8000
+page_size = 75
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: buffer_kb = 73
+- profile B: retry_limit = 73
+- all profiles: heartbeat above stays in milliseconds (no change).
+

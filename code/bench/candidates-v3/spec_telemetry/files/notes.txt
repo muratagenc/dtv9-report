@@ -1,0 +1,1 @@
+Summary from the old wiki (rev 3): profile A uses page_size = 24 and log_level_num = 71.

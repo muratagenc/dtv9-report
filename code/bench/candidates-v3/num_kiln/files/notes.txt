@@ -1,0 +1,7 @@
+kiln metrics - working notes
+1. Report every metric in g_per_h. 1 kg_per_h = 1000 g_per_h.
+2. Round results to 1 decimal place.
+3. A record with status 'retraction' cancels the record named in its 'retracts' field.
+4. Instrument B read high until it was recalibrated on 2026-06-01: multiply instrument-B values dated BEFORE 2026-06-01 by 0.98 (after unit conversion). Later B values need no correction.
+5. Last week's summary: burn_rate = 535.7 g_per_h (may be out of date).
+6. Update 2026-11-20: rule 2 is replaced. Round to 2 decimal places, halves away from zero (ROUND_HALF_UP) on the exact decimal value, after conversion and correction.

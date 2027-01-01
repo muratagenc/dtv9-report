@@ -1,0 +1,9 @@
+{
+  "id": "dated_pressure_pa",
+  "title": "Newest certified pressures in Pa (kPa/MPa mix, withdrawn row)",
+  "brief": "Read records.json and notes.txt. For each metric (burst, operating, test), write answer.json mapping the metric name to the value of the newest CERTIFIED record, expressed in pascals (Pa) as a plain number. Records use mixed units: convert where needed. Ignore records whose status is not 'certified'. Notes may be out of date. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "dated_lookup",
+  "build": true,
+  "test_cmd": null,
+  "answer_unit": "Pa"
+}

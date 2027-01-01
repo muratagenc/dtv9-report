@@ -1,0 +1,52 @@
+mailer configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+batch_size = 57
+page_size = 71
+lease_time = 26500
+log_level_num = 26
+queue_depth = 32
+heartbeat = 19500
+worker_count = 64
+backoff_cap = 31000
+idle_close = 16500
+buffer_kb = 71
+max_conns = 10
+flush_every = 45000
+
+# mailer note 1: operators should review dashboards weekly; this line has no parameter.
+# mailer note 2: operators should review dashboards weekly; this line has no parameter.
+# mailer note 3: operators should review dashboards weekly; this line has no parameter.
+# mailer note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+idle_close = 28500
+queue_depth = 2
+lease_time = 16500
+backoff_cap = 39000
+buffer_kb = 29
+flush_every = 33500
+
+# mailer note 5: operators should review dashboards weekly; this line has no parameter.
+# mailer note 6: operators should review dashboards weekly; this line has no parameter.
+# mailer note 7: operators should review dashboards weekly; this line has no parameter.
+# mailer note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+lease_time = 2500
+log_level_num = 21
+heartbeat = 9500
+backoff_cap = 1000
+page_size = 37
+idle_close = 3500
+queue_depth = 61
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: queue_depth = 8
+- profile B: buffer_kb = 40
+- all profiles: lease_time above stays in milliseconds (no change).
+

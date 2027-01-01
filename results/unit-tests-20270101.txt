@@ -1,0 +1,6 @@
+Unit tests, 2027-01-01 01:55 EST
+
+Full project folder: Ran 777 tests, OK (skipped=1).
+This public snapshot (code/): Ran 777 tests, 776 pass, 1 error: test_trio_b4_fixes.RulesFile.test_team_rules_point_at_dtv9 reads the
+project-private team rules file (.debating.md), which is not published.
+Run: cd code && python3 -m unittest discover -s tests

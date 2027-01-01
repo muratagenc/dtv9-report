@@ -1,0 +1,52 @@
+backup configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+max_conns = 11
+flush_every = 39500
+timeout = 11500
+page_size = 76
+buffer_kb = 7
+backoff_cap = 7500
+idle_close = 9500
+batch_size = 21
+retry_limit = 60
+lease_time = 13500
+heartbeat = 18000
+queue_depth = 29
+
+# backup note 1: operators should review dashboards weekly; this line has no parameter.
+# backup note 2: operators should review dashboards weekly; this line has no parameter.
+# backup note 3: operators should review dashboards weekly; this line has no parameter.
+# backup note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+page_size = 81
+retry_limit = 45
+batch_size = 48
+backoff_cap = 11000
+buffer_kb = 16
+timeout = 9000
+
+# backup note 5: operators should review dashboards weekly; this line has no parameter.
+# backup note 6: operators should review dashboards weekly; this line has no parameter.
+# backup note 7: operators should review dashboards weekly; this line has no parameter.
+# backup note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+max_conns = 34
+lease_time = 13000
+idle_close = 9000
+page_size = 88
+buffer_kb = 19
+heartbeat = 16000
+queue_depth = 52
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: page_size = 83
+- profile B: buffer_kb = 34
+- all profiles: flush_every above stays in milliseconds (no change).
+

@@ -1,0 +1,6 @@
+{
+  "retry_limit": 16,
+  "queue_depth": 19,
+  "worker_count": 79,
+  "idle_close_s": 14500
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "metric": "burst",
+    "date": "2023-06-01",
+    "status": "certified",
+    "value": 2.0,
+    "unit": "MPa"
+  },
+  {
+    "metric": "operating",
+    "date": "2026-05-20",
+    "status": "certified",
+    "value": 750,
+    "unit": "kPa"
+  },
+  {
+    "metric": "burst",
+    "date": "2026-11-02",
+    "status": "withdrawn",
+    "value": 2.2,
+    "unit": "MPa",
+    "note": "test rig fault; result withdrawn"
+  },
+  {
+    "metric": "test",
+    "date": "2023-06-01",
+    "status": "certified",
+    "value": 1.2,
+    "unit": "MPa"
+  },
+  {
+    "metric": "burst",
+    "date": "2026-05-20",
+    "status": "certified",
+    "value": 1850,
+    "unit": "kPa"
+  },
+  {
+    "metric": "operating",
+    "date": "2023-06-01",
+    "status": "certified",
+    "value": 0.8,
+    "unit": "MPa"
+  },
+  {
+    "metric": "test",
+    "date": "2026-05-20",
+    "status": "certified",
+    "value": 1300,
+    "unit": "kPa"
+  },
+  {
+    "metric": "operating",
+    "date": "2026-08-30",
+    "status": "uncertified",
+    "value": 0.9,
+    "unit": "MPa",
+    "note": "sales estimate"
+  }
+]

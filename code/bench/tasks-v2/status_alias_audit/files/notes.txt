@@ -1,0 +1,10 @@
+Migration notes (old tracker -> new tracker)
+
+The CSV keeps the status words of whichever tracker a job came from.
+Most jobs were created in the new tracker. Import ran on 2026-04-02.
+Some fields (assignee, labels) were dropped in the import and are not in this file.
+Status mapping used by reporting:
+  closed -> done   (the old tracker's word for finished work)
+  in_progress, reopened -> open
+  wontfix -> cancelled
+Anything already in new-tracker words (done, open, cancelled) stays as it is.

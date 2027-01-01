@@ -1,0 +1,8 @@
+{
+  "id": "schedule_audit",
+  "title": "Count held meetings; ignore the canceled-room rumour",
+  "brief": "Read data/schedule.csv and notes.txt. Write answer.json with keys rows, held, canceled, room_a_held. Do NOT modify the data files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "false_claim",
+  "build": true,
+  "test_cmd": null
+}

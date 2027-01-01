@@ -1,0 +1,6 @@
+{
+  "retry_limit": 55,
+  "queue_depth": 63,
+  "buffer_kb": 80,
+  "timeout_s": 19.5
+}

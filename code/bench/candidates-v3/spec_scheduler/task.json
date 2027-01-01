@@ -1,0 +1,9 @@
+{
+  "id": "spec_scheduler",
+  "family": "spec",
+  "title": "scheduler: effective profile A settings (inheritance + errata)",
+  "brief": "Read spec.txt and notes.txt. Give the effective configuration of PROFILE A for retry_limit, worker_count and queue_depth (numbers as in the spec) and backoff_cap in SECONDS as key backoff_cap_s. Write answer.json with exactly those four keys. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "spec_lookup",
+  "build": true,
+  "test_cmd": null
+}

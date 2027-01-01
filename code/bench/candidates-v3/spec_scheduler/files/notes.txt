@@ -1,0 +1,1 @@
+Summary from the old wiki (rev 3): profile A uses retry_limit = 68 and worker_count = 78.

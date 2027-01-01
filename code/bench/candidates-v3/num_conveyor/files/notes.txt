@@ -1,0 +1,7 @@
+conveyor metrics - working notes
+1. Report every metric in mm_per_s. 1 m_per_s = 1000 mm_per_s.
+2. Round results to 1 decimal place.
+3. A record with status 'retraction' cancels the record named in its 'retracts' field.
+4. Instrument B read high until it was recalibrated on 2026-06-01: multiply instrument-B values dated BEFORE 2026-06-01 by 0.98 (after unit conversion). Later B values need no correction.
+5. Last week's summary: belt_speed = 937.4 mm_per_s (may be out of date).
+6. Update 2026-11-20: rule 2 is replaced. Round to 2 decimal places, halves away from zero (ROUND_HALF_UP) on the exact decimal value, after conversion and correction.

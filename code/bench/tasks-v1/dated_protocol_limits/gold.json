@@ -1,0 +1,7 @@
+{
+  "timeout_ms": 500,
+  "retry_max": 3,
+  "window_s": 20,
+  "batch": 24,
+  "ttl_s": 90
+}

@@ -1,0 +1,8 @@
+id,room,status
+1,A,held
+2,B,held
+3,A,canceled
+4,C,held
+5,B,canceled
+6,C,held
+7,A,held

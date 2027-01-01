@@ -1,0 +1,9 @@
+{
+  "id": "spec_backup",
+  "family": "spec",
+  "title": "backup: effective profile A settings (inheritance + errata)",
+  "brief": "Read spec.txt and notes.txt. Give the effective configuration of PROFILE A for page_size, buffer_kb and max_conns (numbers as in the spec) and flush_every in SECONDS as key flush_every_s. Write answer.json with exactly those four keys. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "spec_lookup",
+  "build": true,
+  "test_cmd": null
+}

@@ -1,0 +1,52 @@
+telemetry configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+batch_size = 42
+page_size = 15
+worker_count = 66
+lease_time = 23500
+flush_every = 32500
+retry_limit = 14
+backoff_cap = 25000
+heartbeat = 24500
+buffer_kb = 28
+queue_depth = 9
+log_level_num = 47
+timeout = 6500
+
+# telemetry note 1: operators should review dashboards weekly; this line has no parameter.
+# telemetry note 2: operators should review dashboards weekly; this line has no parameter.
+# telemetry note 3: operators should review dashboards weekly; this line has no parameter.
+# telemetry note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+lease_time = 5000
+heartbeat = 24000
+page_size = 24
+timeout = 38500
+log_level_num = 60
+flush_every = 37500
+
+# telemetry note 5: operators should review dashboards weekly; this line has no parameter.
+# telemetry note 6: operators should review dashboards weekly; this line has no parameter.
+# telemetry note 7: operators should review dashboards weekly; this line has no parameter.
+# telemetry note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+buffer_kb = 89
+heartbeat = 17000
+retry_limit = 65
+worker_count = 53
+lease_time = 9500
+backoff_cap = 27500
+flush_every = 36500
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: page_size = 29
+- profile B: log_level_num = 71
+- all profiles: lease_time above stays in milliseconds (no change).
+

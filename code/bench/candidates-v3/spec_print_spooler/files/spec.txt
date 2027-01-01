@@ -1,0 +1,52 @@
+print_spooler configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+worker_count = 46
+max_conns = 10
+flush_every = 5500
+heartbeat = 41500
+batch_size = 64
+lease_time = 8500
+retry_limit = 79
+timeout = 22000
+page_size = 4
+buffer_kb = 5
+log_level_num = 88
+queue_depth = 7
+
+# print_spooler note 1: operators should review dashboards weekly; this line has no parameter.
+# print_spooler note 2: operators should review dashboards weekly; this line has no parameter.
+# print_spooler note 3: operators should review dashboards weekly; this line has no parameter.
+# print_spooler note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+log_level_num = 58
+worker_count = 10
+max_conns = 70
+timeout = 39500
+retry_limit = 61
+batch_size = 74
+
+# print_spooler note 5: operators should review dashboards weekly; this line has no parameter.
+# print_spooler note 6: operators should review dashboards weekly; this line has no parameter.
+# print_spooler note 7: operators should review dashboards weekly; this line has no parameter.
+# print_spooler note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+retry_limit = 26
+worker_count = 4
+queue_depth = 50
+page_size = 41
+buffer_kb = 8
+lease_time = 31000
+flush_every = 36000
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: log_level_num = 62
+- profile B: worker_count = 22
+- all profiles: flush_every above stays in milliseconds (no change).
+

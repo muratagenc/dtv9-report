@@ -1,0 +1,10 @@
+{
+  "id": "code_allocate_cents",
+  "family": "code",
+  "title": "Bill split loses cents (split.py, invoice.py, money.py)",
+  "brief": "split_bill() in invoice.py sometimes loses cents. Fix the code so it follows the docstrings and all tests pass. Keep the public functions and their signatures.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

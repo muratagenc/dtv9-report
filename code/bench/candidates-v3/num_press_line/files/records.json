@@ -1,0 +1,93 @@
+[
+  {
+    "id": "R05",
+    "metric": "eject_force",
+    "date": "2025-06-17",
+    "status": "certified",
+    "value": 269.2,
+    "unit": "N",
+    "instrument": "A"
+  },
+  {
+    "id": "R07",
+    "metric": "eject_force",
+    "date": "2026-08-02",
+    "status": "draft",
+    "value": 280.2,
+    "unit": "N",
+    "instrument": "A"
+  },
+  {
+    "id": "R01",
+    "metric": "clamp_force",
+    "date": "2025-07-18",
+    "status": "certified",
+    "value": 684.6,
+    "unit": "N",
+    "instrument": "A"
+  },
+  {
+    "id": "R10",
+    "metric": "max_force",
+    "date": "2026-11-06",
+    "status": "draft",
+    "value": 641.1,
+    "unit": "N",
+    "instrument": "A"
+  },
+  {
+    "id": "R02",
+    "metric": "clamp_force",
+    "date": "2026-04-07",
+    "status": "certified",
+    "value": 0.720605,
+    "unit": "kN",
+    "instrument": "A"
+  },
+  {
+    "id": "R06",
+    "metric": "eject_force",
+    "date": "2026-05-24",
+    "status": "certified",
+    "value": 0.303205,
+    "unit": "kN",
+    "instrument": "B"
+  },
+  {
+    "id": "R04",
+    "metric": "clamp_force",
+    "date": "2026-10-02",
+    "status": "retraction",
+    "value": null,
+    "unit": null,
+    "retracts": "R03",
+    "instrument": "A"
+  },
+  {
+    "id": "R03",
+    "metric": "clamp_force",
+    "date": "2026-09-13",
+    "status": "certified",
+    "value": 691.6,
+    "unit": "N",
+    "instrument": "A"
+  },
+  {
+    "id": "R08",
+    "metric": "max_force",
+    "date": "2025-08-10",
+    "status": "certified",
+    "value": 644.1,
+    "unit": "N",
+    "instrument": "A"
+  },
+  {
+    "id": "R09",
+    "metric": "max_force",
+    "date": "2026-07-11",
+    "status": "certified",
+    "value": 0.661105,
+    "unit": "kN",
+    "instrument": "B"
+  }
+]

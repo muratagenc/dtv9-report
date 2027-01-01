@@ -1,0 +1,9 @@
+{
+  "id": "parse_kv",
+  "title": "Parse key=value pairs including empty values",
+  "brief": "Fix parse_kv.py so parse_kv('a=1;b=;c=3') returns {'a':'1','b':'','c':'3'} and ignores empty segments.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

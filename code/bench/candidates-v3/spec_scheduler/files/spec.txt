@@ -1,0 +1,52 @@
+scheduler configuration specification, rev 4
+========================================
+
+All durations are in milliseconds unless a line says otherwise.
+A profile inherits every parameter it does not set from [defaults].
+
+[defaults]
+backoff_cap = 25000
+queue_depth = 61
+worker_count = 61
+log_level_num = 90
+flush_every = 13000
+heartbeat = 25500
+retry_limit = 52
+timeout = 4000
+buffer_kb = 52
+page_size = 73
+idle_close = 34500
+batch_size = 74
+
+# scheduler note 1: operators should review dashboards weekly; this line has no parameter.
+# scheduler note 2: operators should review dashboards weekly; this line has no parameter.
+# scheduler note 3: operators should review dashboards weekly; this line has no parameter.
+# scheduler note 4: operators should review dashboards weekly; this line has no parameter.
+
+[profile A]
+retry_limit = 68
+buffer_kb = 3
+log_level_num = 48
+heartbeat = 25000
+worker_count = 48
+page_size = 55
+
+# scheduler note 5: operators should review dashboards weekly; this line has no parameter.
+# scheduler note 6: operators should review dashboards weekly; this line has no parameter.
+# scheduler note 7: operators should review dashboards weekly; this line has no parameter.
+# scheduler note 8: operators should review dashboards weekly; this line has no parameter.
+
+[profile B]
+buffer_kb = 62
+heartbeat = 8000
+queue_depth = 89
+flush_every = 39500
+worker_count = 30
+retry_limit = 77
+idle_close = 24500
+
+Errata (rev 4.1, supersedes the sections above where they conflict)
+- profile A: retry_limit = 70
+- profile B: worker_count = 78
+- all profiles: backoff_cap above stays in milliseconds (no change).
+

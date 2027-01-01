@@ -1,0 +1,9 @@
+{
+  "id": "clamp_range",
+  "title": "Fix clamp so inclusive bounds stay inside [lo, hi]",
+  "brief": "Fix clamp.py so clamp(x, lo, hi) returns x when lo <= x <= hi, lo when x < lo, and hi when x > hi.",
+  "kind": "coding",
+  "build": true,
+  "test_cmd": "python3 -m unittest discover -s tests",
+  "hidden_cmd": "python3 -m unittest discover -s hidden_tests"
+}

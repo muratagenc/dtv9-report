@@ -1,0 +1,1 @@
+Manual v2 (2025): max 80 C, min -30 C, alarm 70 C.

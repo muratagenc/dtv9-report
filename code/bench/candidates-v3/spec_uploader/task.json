@@ -1,0 +1,9 @@
+{
+  "id": "spec_uploader",
+  "family": "spec",
+  "title": "uploader: effective profile A settings (inheritance + errata)",
+  "brief": "Read spec.txt and notes.txt. Give the effective configuration of PROFILE A for retry_limit, worker_count and log_level_num (numbers as in the spec) and timeout in SECONDS as key timeout_s. Write answer.json with exactly those four keys. Do NOT modify the source files. If you cannot write files, end your reply with the same JSON object in a ```json block.",
+  "kind": "spec_lookup",
+  "build": true,
+  "test_cmd": null
+}
